@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "conversation_id": "2128103686958428176",
+    "created_at": "2026-12-03T08:03:56.000Z",
+    "display_text_range": [
+      30,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T09:03:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128399823095447948"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "3190591392",
+          "start": 0,
+          "username": "seimei_arab"
+        },
+        {
+          "end": 29,
+          "id": "1788485889225834496",
+          "start": 13,
+          "username": "YesterdayOrange"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128399823095447948",
+    "in_reply_to_user_id": "3190591392",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128395856219172968",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@seimei_arab @YesterdayOrange 我没有好结局，也没有和我一样的猪。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "conversation_id": "2128103686958428176",
+        "created_at": "2026-12-03T08:03:56.000Z",
+        "display_text_range": [
+          30,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T09:03:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128399823095447948"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "3190591392",
+              "start": 0,
+              "username": "seimei_arab"
+            },
+            {
+              "end": 29,
+              "id": "1788485889225834496",
+              "start": 13,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128399823095447948",
+        "in_reply_to_user_id": "3190591392",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128395856219172968",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@seimei_arab @YesterdayOrange 我没有好结局，也没有和我一样的猪。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3190591392",
+        "conversation_id": "2128103686958428176",
+        "created_at": "2026-12-03T07:48:10.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T08:48:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128395856219172968"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            },
+            {
+              "end": 24,
+              "id": "1739391734491086848",
+              "start": 17,
+              "username": "IXXA00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128395856219172968",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128103686958428176",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange @IXXA00"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Nanning, Guangxi Zhuangzu Zizhiqu, China",
+              "geo": {
+                "coordinates": [
+                  108.31667,
+                  22.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Nanning",
+              "region": "Guangxi Zhuangzu Zizhiqu"
+            }
+          ]
+        },
+        "description": "小男女孩，照片在亮点。更近一步：🚪52/188",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁",
+        "most_recent_tweet_id": "2128399823095447948",
+        "name": "isla🪺",
+        "pinned_tweet_id": "2127931438968570341",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1793576698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8308,
+          "following_count": 2552,
+          "like_count": 50786,
+          "listed_count": 20,
+          "media_count": 3835,
+          "tweet_count": 50131
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-05-10T09:38:43.000Z",
+        "description": "炫压抑保守老登 理想车主 川粉 上世纪的残党 全栈芯片设计博士",
+        "id": "3190591392",
+        "is_identity_verified": false,
+        "location": "Kansas",
+        "most_recent_tweet_id": "2128396746145612269",
+        "name": "阿拉伯晴明 ~e/~acc",
+        "pinned_tweet_id": "2120881473385365752",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3190591392/1759430219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973819509313294336/n7zcXwmj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6155,
+          "following_count": 821,
+          "like_count": 33165,
+          "listed_count": 27,
+          "media_count": 664,
+          "tweet_count": 18669
+        },
+        "url": "",
+        "username": "seimei_arab",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128390473853321223",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2127976085044564148",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13192,
+          "following_count": 5777,
+          "like_count": 114323,
+          "listed_count": 27,
+          "media_count": 2996,
+          "tweet_count": 24314
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

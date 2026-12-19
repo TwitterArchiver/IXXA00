@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "WhatsApp Messenger, or simply WhatsApp, is an internationally available American freeware, cross-platform centralized instant messaging and voice-over-IP service owned by Meta Platforms.",
+          "id": "1502374025170882561",
+          "name": "WhatsApp"
+        }
+      }
+    ],
+    "conversation_id": "2126829022885876142",
+    "created_at": "2026-11-29T00:02:08.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T01:02:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126829022885876142"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sbzomer/status…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/sbzomer/status/2126587569768956264",
+          "start": 7,
+          "url": "https://t.co/yuvlMVRrz9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126829022885876142",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126587569768956264",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "蛋糕（好吃） https://t.co/yuvlMVRrz9"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15189,
+        "height": 270,
+        "media_key": "13_2125985563106766848",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125985563106766848/img/gpvIhMOf8cAxtZwQ.jpg",
+        "public_metrics": {
+          "view_count": 566557
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125985563106766848/vid/avc1/480x270/qMW0xHt-R7z8mKvf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125985563106766848/pl/pqCcR2CCxZ6nmWNJ.m3u8?v=cfc"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "WhatsApp Messenger, or simply WhatsApp, is an internationally available American freeware, cross-platform centralized instant messaging and voice-over-IP service owned by Meta Platforms.",
+              "id": "1502374025170882561",
+              "name": "WhatsApp"
+            }
+          }
+        ],
+        "conversation_id": "2126829022885876142",
+        "created_at": "2026-11-29T00:02:08.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T01:02:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126829022885876142"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sbzomer/status…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/sbzomer/status/2126587569768956264",
+              "start": 7,
+              "url": "https://t.co/yuvlMVRrz9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126829022885876142",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126587569768956264",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "蛋糕（好吃） https://t.co/yuvlMVRrz9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125985563106766848"
+          ],
+          "media_source_tweet_id": [
+            "2125985571696673246"
+          ]
+        },
+        "author_id": "1088879983953629186",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "WhatsApp Messenger, or simply WhatsApp, is an internationally available American freeware, cross-platform centralized instant messaging and voice-over-IP service owned by Meta Platforms.",
+              "id": "1502374025170882561",
+              "name": "WhatsApp"
+            }
+          }
+        ],
+        "conversation_id": "2126587569768956264",
+        "created_at": "2026-11-28T08:02:41.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:02:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126587569768956264"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nYbK57xNfR",
+              "end": 87,
+              "expanded_url": "https://x.com/sognxs/status/2125985571696673246/video/1",
+              "media_key": "13_2125985563106766848",
+              "start": 64,
+              "url": "https://t.co/nYbK57xNfR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126587569768956264",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "13_2125985563106766848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4471,
+          "impression_count": 758827,
+          "like_count": 25322,
+          "quote_count": 40,
+          "reply_count": 54,
+          "retweet_count": 990
+        },
+        "reply_settings": "everyone",
+        "text": "Biri whatsapp’ta uzun bir şey anlatırken ona bu gif’i atacağım  https://t.co/nYbK57xNfR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Nanning, Guangxi Zhuangzu Zizhiqu, China",
+              "geo": {
+                "coordinates": [
+                  108.31667,
+                  22.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Nanning",
+              "region": "Guangxi Zhuangzu Zizhiqu"
+            }
+          ]
+        },
+        "description": "你以为因为我穷、低微、不美，矮小，我就没有灵魂，没有心吗?",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁",
+        "most_recent_tweet_id": "2126829022885876142",
+        "name": "isla 🐖",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1793576698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8328,
+          "following_count": 3511,
+          "like_count": 50571,
+          "listed_count": 20,
+          "media_count": 3814,
+          "tweet_count": 49940
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-25T19:23:13.000Z",
+        "description": "per aspera ad astra 💫 @GalatasaraySK\nücretli rt için 📩",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 22,
+                "username": "GalatasaraySK"
+              }
+            ]
+          }
+        },
+        "id": "1088879983953629186",
+        "is_identity_verified": true,
+        "location": "RABİA 🩶",
+        "most_recent_tweet_id": "2126785976441975085",
+        "name": "Ömerr",
+        "pinned_tweet_id": "2125118467988709693",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1088879983953629186/1763743324",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118042001677410304/g6vdi58H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 159188,
+          "following_count": 153603,
+          "like_count": 597361,
+          "listed_count": 84,
+          "media_count": 2766,
+          "tweet_count": 101243
+        },
+        "url": "",
+        "username": "sbzomer",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

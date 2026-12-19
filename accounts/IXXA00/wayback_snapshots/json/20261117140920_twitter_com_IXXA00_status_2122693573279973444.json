@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+          "id": "1557697289971322880",
+          "name": "Sports & Fitness Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Exercise and fitness",
+          "id": "847872878041219072",
+          "name": "Fitness"
+        }
+      }
+    ],
+    "conversation_id": "2122693573279973444",
+    "created_at": "2026-11-17T14:09:20.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T15:09:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122693573279973444"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/17fruits_mix/s…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/17fruits_mix/status/2122646213459865653",
+          "start": 12,
+          "url": "https://t.co/80MrRThCtc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122693573279973444",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122646213459865653",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我 50 岁也要这样。 https://t.co/80MrRThCtc"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10726,
+        "height": 3840,
+        "media_key": "13_2122646119771738113",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122646119771738113/img/PFVwHNWgr2X2Hbt4.jpg",
+        "public_metrics": {
+          "view_count": 7787
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122646119771738113/vid/avc1/320x568/mDYnx9bbM_wKZONN.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122646119771738113/vid/avc1/720x1280/jCtUhKd5iFe0xgOj.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122646119771738113/vid/avc1/480x852/c-GmtZ8zh99VTBed.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122646119771738113/pl/xXxa5BZkVn8zI5zX.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122646119771738113/vid/avc1/2160x3840/Zb3qyPqXPSwySwCF.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122646119771738113/vid/avc1/1080x1920/oXjYhnQyxaCCyJQ5.mp4"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Exercise and fitness",
+              "id": "847872878041219072",
+              "name": "Fitness"
+            }
+          }
+        ],
+        "conversation_id": "2122693573279973444",
+        "created_at": "2026-11-17T14:09:20.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:09:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122693573279973444"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/17fruits_mix/s…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/17fruits_mix/status/2122646213459865653",
+              "start": 12,
+              "url": "https://t.co/80MrRThCtc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122693573279973444",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122646213459865653",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我 50 岁也要这样。 https://t.co/80MrRThCtc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122646119771738113"
+          ]
+        },
+        "author_id": "1159753686135930880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Exercise and fitness",
+              "id": "847872878041219072",
+              "name": "Fitness"
+            }
+          }
+        ],
+        "conversation_id": "2122646213459865653",
+        "created_at": "2026-11-17T11:01:08.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T12:01:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122646213459865653"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/G2CrQZK9KB",
+              "end": 150,
+              "expanded_url": "https://x.com/17fruits_mix/status/2122646213459865653/video/1",
+              "media_key": "13_2122646119771738113",
+              "start": 127,
+              "url": "https://t.co/G2CrQZK9KB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122646213459865653",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2122646119771738113"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 17755,
+          "like_count": 745,
+          "quote_count": 7,
+          "reply_count": 42,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "今日、50歳になりました🍎\n\n42歳から筋トレを始めて、できなかったことが少しずつできるようになって。\n気づけば人生まで、ずいぶん面白くなりました。\n\n50代は、どんな自分になっていくんだろう🔥\n\nこれからも自分のペースで。\nレベルアップを楽しもう！🌈 https://t.co/G2CrQZK9KB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "description": "相望不相即，相思不相见。",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "0.83 kg",
+        "most_recent_tweet_id": "2122693573279973444",
+        "name": "isla1",
+        "pinned_tweet_id": "2122288420584358270",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1793576698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8376,
+          "following_count": 4028,
+          "like_count": 50027,
+          "listed_count": 19,
+          "media_count": 3757,
+          "tweet_count": 49362
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-09T09:10:00.000Z",
+        "description": "49歳 | 元ビキニ選手🥇×3 | NESTA認定フィットネス栄養SP\n40代から身体を変えた食事・筋トレ・美容はnote→📖https://t.co/dC6vjPU4HB\nお仕事のお問い合わせ→DM✉️\nQ&Aはインスタハイライトに↓",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "note.com/lisa_fruits_mix",
+                "end": 86,
+                "expanded_url": "https://note.com/lisa_fruits_mix",
+                "start": 63,
+                "url": "https://t.co/dC6vjPU4HB"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/lisalisa_1117",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/lisalisa_1117",
+                "start": 0,
+                "url": "https://t.co/E0okieh4Sh"
+              }
+            ]
+          }
+        },
+        "id": "1159753686135930880",
+        "is_identity_verified": false,
+        "location": "東京都",
+        "most_recent_tweet_id": "2122679042017210547",
+        "name": "リサリサフルーツミックス",
+        "pinned_tweet_id": "2102621609253322945",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1159753686135930880/1773717404",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042050788147802112/-VLMzmqS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17938,
+          "following_count": 1147,
+          "like_count": 24482,
+          "listed_count": 64,
+          "media_count": 3981,
+          "tweet_count": 20541
+        },
+        "url": "https://t.co/E0okieh4Sh",
+        "username": "17fruits_mix",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "conversation_id": "2114884282581930478",
+    "created_at": "2026-10-28T10:57:14.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T11:57:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115397475465085257"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1815385958889766912",
+          "start": 0,
+          "username": "BXZ2007"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115397475465085257",
+    "in_reply_to_user_id": "1815385958889766912",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115394383872975260",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BXZ2007 哥哥"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2115394383872975260].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2115394383872975260",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2115394383872975260"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "conversation_id": "2114884282581930478",
+        "created_at": "2026-10-28T10:57:14.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:57:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115397475465085257"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1815385958889766912",
+              "start": 0,
+              "username": "BXZ2007"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115397475465085257",
+        "in_reply_to_user_id": "1815385958889766912",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115394383872975260",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BXZ2007 哥哥"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "description": "一袋香脆鱿鱼(芥末味)。",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁省",
+        "most_recent_tweet_id": "2115397475465085257",
+        "name": "香脆鱿鱼条 isla",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1790759090",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8156,
+          "following_count": 4396,
+          "like_count": 48854,
+          "listed_count": 18,
+          "media_count": 3673,
+          "tweet_count": 48359
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-22T13:58:52.000Z",
+        "description": "花开绝顶独为峰，万里冰封一点红",
+        "id": "1815385958889766912",
+        "is_identity_verified": false,
+        "location": "America",
+        "most_recent_tweet_id": "2064902021065609407",
+        "name": "BXZ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1815385958889766912/1721657291",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1815388273298276352/fHSqSsrv_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 106,
+          "like_count": 444,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "BXZ2007",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

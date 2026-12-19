@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10027232467",
+          "name": "Microsoft"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10027604610",
+          "name": "Microsoft Windows"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10027604610",
+          "name": "Microsoft Windows"
+        }
+      }
+    ],
+    "conversation_id": "2129683742092620006",
+    "created_at": "2026-12-06T21:05:46.000Z",
+    "display_text_range": [
+      0,
+      154
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T22:05:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129683742092620006"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2129683742092620006",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我最喜欢的操作系统版本是 Windows Me(Millennium Edition)，因为里面的壁纸和屏保在当时看来实在太高级了。\n那时候我还不会上网，每天就对着电脑翻来覆去地折腾系统设置，玩那些只有几百 KB 的小游戏。\n这些只能在 16 位环境下运行的老古董，直到现在我都还珍藏着。\n直到后来到了 XP 时代，我最初的互联网记忆才算真正萌芽"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我最喜欢的操作系统版本是 Windows Me(Millennium Edition)，因为里面的壁纸和屏保在当时看来实在太高级了。\n那时候我还不会上网，每天就对着电脑翻来覆去地折腾系统设置，玩那些只有几百 KB 的小游戏。\n这些只能在 16 位环境下运行的老古董，直到现在我都还珍藏着。\n直到后来到了 XP"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10027604610",
+              "name": "Microsoft Windows"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10027604610",
+              "name": "Microsoft Windows"
+            }
+          }
+        ],
+        "conversation_id": "2129683742092620006",
+        "created_at": "2026-12-06T21:05:46.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T22:05:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129683742092620006"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129683742092620006",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我最喜欢的操作系统版本是 Windows Me(Millennium Edition)，因为里面的壁纸和屏保在当时看来实在太高级了。\n那时候我还不会上网，每天就对着电脑翻来覆去地折腾系统设置，玩那些只有几百 KB 的小游戏。\n这些只能在 16 位环境下运行的老古董，直到现在我都还珍藏着。\n直到后来到了 XP 时代，我最初的互联网记忆才算真正萌芽"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我最喜欢的操作系统版本是 Windows Me(Millennium Edition)，因为里面的壁纸和屏保在当时看来实在太高级了。\n那时候我还不会上网，每天就对着电脑翻来覆去地折腾系统设置，玩那些只有几百 KB 的小游戏。\n这些只能在 16 位环境下运行的老古董，直到现在我都还珍藏着。\n直到后来到了 XP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Nanning, Guangxi Zhuangzu Zizhiqu, China",
+              "geo": {
+                "coordinates": [
+                  108.31667,
+                  22.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Nanning",
+              "region": "Guangxi Zhuangzu Zizhiqu"
+            }
+          ]
+        },
+        "description": "小男女孩，照片在亮点。更近一步：🚪52/188",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁",
+        "most_recent_tweet_id": "2129683742092620006",
+        "name": "isla🪺",
+        "pinned_tweet_id": "2129073246138229210",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1793576698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8310,
+          "following_count": 2553,
+          "like_count": 50928,
+          "listed_count": 20,
+          "media_count": 3860,
+          "tweet_count": 50302
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

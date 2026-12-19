@@ -1,0 +1,514 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "conversation_id": "2127710199784042728",
+    "created_at": "2026-12-02T05:37:14.000Z",
+    "display_text_range": [
+      8,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T06:37:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128000517079290193"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "147786784",
+          "start": 0,
+          "username": "yetone"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128000517079290193",
+    "in_reply_to_user_id": "147786784",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127710199784042728",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yetone ？"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8826,
+        "height": 1804,
+        "media_key": "13_2127710167399829504",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127710167399829504/img/dzAWXLURDMQuW3Tl.jpg",
+        "public_metrics": {
+          "view_count": 110633
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127710167399829504/vid/avc1/1014x1804/G3aX6hhhjJaKVdXl.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127710167399829504/vid/avc1/720x1280/x9XYeVG-e17T40G9.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127710167399829504/vid/avc1/480x852/SeASiXuxqD2bz-uy.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127710167399829504/pl/ndCECM7hDDgZAO5y.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127710167399829504/vid/avc1/320x568/y6frDs1vmz1EYFVf.mp4"
+          }
+        ],
+        "width": 1014
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "conversation_id": "2127710199784042728",
+        "created_at": "2026-12-02T05:37:14.000Z",
+        "display_text_range": [
+          8,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T06:37:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128000517079290193"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "147786784",
+              "start": 0,
+              "username": "yetone"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128000517079290193",
+        "in_reply_to_user_id": "147786784",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127710199784042728",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yetone ？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127710167399829504"
+          ]
+        },
+        "author_id": "147786784",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1697053249440731136",
+              "name": "Apple Event 2023"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1717672666507730944",
+              "name": "Apple Event"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Apple AirPods",
+              "id": "972151914115710976",
+              "name": "Apple AirPods"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology",
+              "id": "857879456773357569",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2127710199784042728",
+        "created_at": "2026-12-01T10:23:37.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T11:23:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127710199784042728"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Available on iOS",
+              "display_url": "testflight.apple.com/join/f73ZD4yb",
+              "end": 119,
+              "expanded_url": "https://testflight.apple.com/join/f73ZD4yb",
+              "images": [
+                {
+                  "height": 1080,
+                  "url": "https://pbs.twimg.com/news_img/2127710248190504960/IWbek1vt?format=jpg&name=orig",
+                  "width": 1080
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127710248190504960/IWbek1vt?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 96,
+              "status": 200,
+              "title": "Join the 博杯 beta",
+              "unwound_url": "https://testflight.apple.com/join/f73ZD4yb",
+              "url": "https://t.co/bzvr6Vq21s"
+            },
+            {
+              "display_url": "pic.x.com/LCNTPReQPc",
+              "end": 143,
+              "expanded_url": "https://x.com/yetone/status/2127710199784042728/video/1",
+              "media_key": "13_2127710167399829504",
+              "start": 120,
+              "url": "https://t.co/LCNTPReQPc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127710199784042728",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127710167399829504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 679,
+          "impression_count": 270432,
+          "like_count": 2036,
+          "quote_count": 65,
+          "reply_count": 213,
+          "retweet_count": 153
+        },
+        "reply_settings": "everyone",
+        "text": "突然想到支持空间音频的 AirPods 里本来就藏着运动传感器，能实时感应耳机怎么转动、哪一面朝上。于是干脆给红木筊杯做了个 AirPods 姿态数字孪生。\n\nTestFlight 公开测试：https://t.co/bzvr6Vq21s https://t.co/LCNTPReQPc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Nanning, Guangxi Zhuangzu Zizhiqu, China",
+              "geo": {
+                "coordinates": [
+                  108.31667,
+                  22.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Nanning",
+              "region": "Guangxi Zhuangzu Zizhiqu"
+            }
+          ]
+        },
+        "description": "小男女孩，照片在亮点。更近一步：🚪52/188",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁",
+        "most_recent_tweet_id": "2128000517079290193",
+        "name": "isla 🐖",
+        "pinned_tweet_id": "2126965257075855602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1793576698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8316,
+          "following_count": 2926,
+          "like_count": 50755,
+          "listed_count": 20,
+          "media_count": 3831,
+          "tweet_count": 50108
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-05-25T01:52:30.000Z",
+        "description": "Built: avante.nvim\n\nBuilding:\n\nhttps://t.co/kQss3piJs8\n\nhttps://t.co/pfq9srNgsd\n\nhttps://t.co/QhQRLD4zQo\n\nhttps://t.co/6ERz2HMx0f\n\nhttps://t.co/fpGnPR5t9C\n\nhttps://t.co/cBN1yzJPIG",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "usemagpie.ai",
+                "end": 54,
+                "expanded_url": "https://usemagpie.ai",
+                "start": 31,
+                "url": "https://t.co/kQss3piJs8"
+              },
+              {
+                "display_url": "alma.now",
+                "end": 79,
+                "expanded_url": "https://alma.now",
+                "start": 56,
+                "url": "https://t.co/pfq9srNgsd"
+              },
+              {
+                "display_url": "cumora.ai",
+                "end": 104,
+                "expanded_url": "https://cumora.ai",
+                "start": 81,
+                "url": "https://t.co/QhQRLD4zQo"
+              },
+              {
+                "display_url": "yansu.app",
+                "end": 129,
+                "expanded_url": "https://yansu.app",
+                "start": 106,
+                "url": "https://t.co/6ERz2HMx0f"
+              },
+              {
+                "display_url": "confirmo.love",
+                "end": 154,
+                "expanded_url": "https://confirmo.love",
+                "start": 131,
+                "url": "https://t.co/fpGnPR5t9C"
+              },
+              {
+                "display_url": "swordgame.ai",
+                "end": 179,
+                "expanded_url": "https://swordgame.ai",
+                "start": 156,
+                "url": "https://t.co/cBN1yzJPIG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/yetone",
+                "end": 23,
+                "expanded_url": "https://github.com/yetone",
+                "start": 0,
+                "url": "https://t.co/KfyoeaqTKV"
+              }
+            ]
+          }
+        },
+        "id": "147786784",
+        "is_identity_verified": true,
+        "location": "无",
+        "most_recent_tweet_id": "2127969859099304157",
+        "name": "yetone",
+        "pinned_tweet_id": "2120602976083718580",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/147786784/1635109454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1458663772017491971/h1-KC--K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 109848,
+          "following_count": 4568,
+          "like_count": 20228,
+          "listed_count": 1242,
+          "media_count": 2420,
+          "tweet_count": 22638
+        },
+        "url": "https://t.co/KfyoeaqTKV",
+        "username": "yetone",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

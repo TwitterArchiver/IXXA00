@@ -1,0 +1,197 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "conversation_id": "2133326652226912751",
+    "created_at": "2026-12-16T23:20:37.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T00:20:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133341558309364090"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1949345660953853952",
+          "start": 0,
+          "username": "UwU1310005"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133341558309364090",
+    "in_reply_to_user_id": "1949345660953853952",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133340383887446505",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@UwU1310005 😋想得美"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2133340383887446505].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2133340383887446505",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2133340383887446505"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "conversation_id": "2133326652226912751",
+        "created_at": "2026-12-16T23:20:37.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T00:20:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133341558309364090"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1949345660953853952",
+              "start": 0,
+              "username": "UwU1310005"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133341558309364090",
+        "in_reply_to_user_id": "1949345660953853952",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133340383887446505",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@UwU1310005 😋想得美"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Nanning, Guangxi Zhuangzu Zizhiqu, China",
+              "geo": {
+                "coordinates": [
+                  108.31667,
+                  22.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Nanning",
+              "region": "Guangxi Zhuangzu Zizhiqu"
+            }
+          ]
+        },
+        "description": "五分之一，1，2，3。\n更近一步：🚪52/188。",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁",
+        "most_recent_tweet_id": "2133341558309364090",
+        "name": "isla ⅕",
+        "pinned_tweet_id": "2130280289125675453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1797160424",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132071471111639040/zWLXznMk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8302,
+          "following_count": 2371,
+          "like_count": 51327,
+          "listed_count": 20,
+          "media_count": 3898,
+          "tweet_count": 50749
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-27T05:46:49.000Z",
+        "description": "S或M都可以喵，是病娇非常粘人，需要天天互动！XP全是小众比如|男娘|扶她|，喜欢交友不要钱，大胆点去私信我好不？",
+        "id": "1949345660953853952",
+        "is_identity_verified": false,
+        "location": "赖床中",
+        "most_recent_tweet_id": "2131940463234224424",
+        "name": "小汤圆UwU",
+        "pinned_tweet_id": "2132028708441727378",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1949345660953853952/1778575712",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2030457867762028544/zAI7YVwp_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 406,
+          "following_count": 177,
+          "like_count": 5327,
+          "listed_count": 1,
+          "media_count": 127,
+          "tweet_count": 1991
+        },
+        "url": "",
+        "username": "UwU1310005",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

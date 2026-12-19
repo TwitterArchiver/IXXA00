@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2131656465341719013",
+    "created_at": "2026-12-12T07:44:40.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T08:44:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131656465341719013"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/JOJO85871961/s…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/JOJO85871961/status/2131587573755818137",
+          "start": 6,
+          "url": "https://t.co/JdzmFczaQl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131656465341719013",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131587573755818137",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "绝世豪猫🐱 https://t.co/JdzmFczaQl"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13233,
+        "height": 1920,
+        "media_key": "13_2131587535021408256",
+        "preview_image_url": "https://pbs.twimg.com/media/HZTrmMWaIAAUwX-.jpg",
+        "public_metrics": {
+          "view_count": 5858
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131587535021408256/vid/avc1/320x568/2QWIKls1U9sBqVx-.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131587535021408256/vid/avc1/480x852/ItTto1tcu8UbGaAJ.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131587535021408256/vid/avc1/1080x1920/qJ1tc86N-X-CX48a.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131587535021408256/pl/Bo-N1WuHzQgtWTK1.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131587535021408256/vid/avc1/720x1280/K7kF5B0mjId3uCFH.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2131656465341719013",
+        "created_at": "2026-12-12T07:44:40.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T08:44:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131656465341719013"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/JOJO85871961/s…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/JOJO85871961/status/2131587573755818137",
+              "start": 6,
+              "url": "https://t.co/JdzmFczaQl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131656465341719013",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131587573755818137",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "绝世豪猫🐱 https://t.co/JdzmFczaQl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131587535021408256"
+          ]
+        },
+        "author_id": "1465540462106742788",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2131587573755818137",
+        "created_at": "2026-12-12T03:10:55.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T04:10:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131587573755818137"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/U7mnpaSplc",
+              "end": 40,
+              "expanded_url": "https://x.com/JOJO85871961/status/2131587573755818137/video/1",
+              "media_key": "13_2131587535021408256",
+              "start": 17,
+              "url": "https://t.co/U7mnpaSplc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131587573755818137",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2131587535021408256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 12920,
+          "like_count": 78,
+          "quote_count": 2,
+          "reply_count": 15,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "上厕所没有纸了，还有我有小猫咪🤗 https://t.co/U7mnpaSplc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "description": "我原本以为我是这块心脏的主人，后来我发现，你才是。更近一步：🚪52/188",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁",
+        "most_recent_tweet_id": "2131656465341719013",
+        "name": "东北大果子 isla🍎",
+        "pinned_tweet_id": "2130280289125675453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1796908488",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131238883295899648/4mLKex3N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8302,
+          "following_count": 2554,
+          "like_count": 51131,
+          "listed_count": 20,
+          "media_count": 3881,
+          "tweet_count": 50565
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T04:37:45.000Z",
+        "description": "AI & Digital Business Builder  |  美股价值投资 | 退役年销售千万跨境电商操盘手 | Web3币圈   |  行为心理学/行为经济学专家 |  玄学/算命\n灵境：https://t.co/wlcs3RAx6N\nAI代充网站：https://t.co/K0tsOJ79Nc",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ljingx.com",
+                "end": 121,
+                "expanded_url": "http://ljingx.com",
+                "start": 98,
+                "url": "https://t.co/wlcs3RAx6N"
+              },
+              {
+                "display_url": "catfk.com/shop/longquanyi",
+                "end": 152,
+                "expanded_url": "https://catfk.com/shop/longquanyi",
+                "start": 129,
+                "url": "https://t.co/K0tsOJ79Nc"
+              }
+            ]
+          }
+        },
+        "id": "1465540462106742788",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2131605894664458656",
+        "name": "龙泉毅",
+        "pinned_tweet_id": "2106705949063078156",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465540462106742788/1788806497",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065838713222156289/EY4Ml_G2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25663,
+          "following_count": 4910,
+          "like_count": 12362,
+          "listed_count": 17,
+          "media_count": 915,
+          "tweet_count": 8986
+        },
+        "url": "",
+        "username": "JOJO85871961",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

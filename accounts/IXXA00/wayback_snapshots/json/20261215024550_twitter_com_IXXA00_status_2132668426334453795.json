@@ -1,0 +1,196 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "conversation_id": "2132645127487414735",
+    "created_at": "2026-12-15T02:45:50.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T03:45:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132668426334453795"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1966169581493563400",
+          "start": 0,
+          "username": "hontounisuki_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132668426334453795",
+    "in_reply_to_user_id": "1966169581493563400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132645127487414735",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hontounisuki_ ？大师"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2132645127487414735].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2132645127487414735",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2132645127487414735"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "conversation_id": "2132645127487414735",
+        "created_at": "2026-12-15T02:45:50.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T03:45:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132668426334453795"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1966169581493563400",
+              "start": 0,
+              "username": "hontounisuki_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132668426334453795",
+        "in_reply_to_user_id": "1966169581493563400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132645127487414735",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hontounisuki_ ？大师"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Nanning, Guangxi Zhuangzu Zizhiqu, China",
+              "geo": {
+                "coordinates": [
+                  108.31667,
+                  22.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Nanning",
+              "region": "Guangxi Zhuangzu Zizhiqu"
+            }
+          ]
+        },
+        "description": "五分之一，1，2，3。\n更近一步：🚪52/188。",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁",
+        "most_recent_tweet_id": "2132668426334453795",
+        "name": "isla ⅕",
+        "pinned_tweet_id": "2130280289125675453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1797160424",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132071471111639040/zWLXznMk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8305,
+          "following_count": 2369,
+          "like_count": 51234,
+          "listed_count": 20,
+          "media_count": 3890,
+          "tweet_count": 50643
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-11T15:59:02.000Z",
+        "description": "一般路过，想到什么说什么\n因为block chain，所以有误b的情况，见谅🙇🏻‍♂️",
+        "id": "1966169581493563400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132652461647376707",
+        "name": "にゃがいも",
+        "pinned_tweet_id": "2097181860938104900",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1966169581493563400/1796814704",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130916956564070401/shsnzE6Y_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 482,
+          "following_count": 238,
+          "like_count": 5566,
+          "listed_count": 1,
+          "media_count": 188,
+          "tweet_count": 2043
+        },
+        "url": "",
+        "username": "hontounisuki_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

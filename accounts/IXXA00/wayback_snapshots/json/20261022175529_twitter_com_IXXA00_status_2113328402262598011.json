@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "conversation_id": "2113283247790813574",
+    "created_at": "2026-10-22T17:55:29.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T18:55:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113328402262598011"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2079388171067117568",
+          "start": 0,
+          "username": "pelikanade"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113328402262598011",
+    "in_reply_to_user_id": "2079388171067117568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113283247790813574",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pelikanade 普利策奖"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1578,
+        "media_key": "3_2113283240673079296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPj6SYa8AAWfhG.jpg",
+        "width": 1184
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "conversation_id": "2113283247790813574",
+        "created_at": "2026-10-22T17:55:29.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T18:55:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113328402262598011"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2079388171067117568",
+              "start": 0,
+              "username": "pelikanade"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113328402262598011",
+        "in_reply_to_user_id": "2079388171067117568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113283247790813574",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pelikanade 普利策奖"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113283240673079296"
+          ]
+        },
+        "author_id": "2079388171067117568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2113283247790813574",
+        "created_at": "2026-10-22T14:56:03.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T15:56:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113283247790813574"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iDpqFKOZK4",
+              "end": 23,
+              "expanded_url": "https://x.com/pelikanade/status/2113283247790813574/photo/1",
+              "media_key": "3_2113283240673079296",
+              "start": 0,
+              "url": "https://t.co/iDpqFKOZK4"
+            },
+            {
+              "display_url": "x.com/pelikanade/sta…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/pelikanade/status/2113278688297107766",
+              "start": 24,
+              "url": "https://t.co/gGMRfREnRV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113283247790813574",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2113283240673079296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113278688297107766",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/iDpqFKOZK4 https://t.co/gGMRfREnRV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "description": "草莓星民族侨务外事委员会",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁省",
+        "most_recent_tweet_id": "2113328402262598011",
+        "name": "草莓星文化旅游体育发展局",
+        "pinned_tweet_id": "2110926395920843128",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1790759090",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8101,
+          "following_count": 4408,
+          "like_count": 48407,
+          "listed_count": 18,
+          "media_count": 3645,
+          "tweet_count": 48025
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T02:09:44.000Z",
+        "description": "stab me with an IV",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "nvirellia.im",
+                "end": 23,
+                "expanded_url": "http://nvirellia.im",
+                "start": 0,
+                "url": "https://t.co/6UYugZ5qtg"
+              }
+            ]
+          }
+        },
+        "id": "2079388171067117568",
+        "is_identity_verified": false,
+        "location": "Neko Hemisphere",
+        "most_recent_tweet_id": "2113310738584629684",
+        "name": "鸢娓Iris",
+        "pinned_tweet_id": "2083462101163798536",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079388171067117568/1789926666",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107845659432984576/PO8TNNGg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 126,
+          "following_count": 276,
+          "like_count": 1242,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 161
+        },
+        "url": "https://t.co/6UYugZ5qtg",
+        "username": "pelikanade",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "conversation_id": "2121057086922690707",
+    "created_at": "2026-11-13T04:35:38.000Z",
+    "display_text_range": [
+      11,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T05:35:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121099648261878144"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1399935392074272771",
+          "start": 0,
+          "username": "ANRUNGSU1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121099648261878144",
+    "in_reply_to_user_id": "1399935392074272771",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121057086922690707",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ANRUNGSU1 帅"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20000,
+        "height": 888,
+        "media_key": "13_2121057068891398144",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121057068891398144/img/PALxNDjrXGRWjBLH.jpg",
+        "public_metrics": {
+          "view_count": 6
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121057068891398144/vid/avc1/518x360/BJLdEMri1h_XBbDU.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121057068891398144/pl/YQM9WPe8ngOKw6Ty.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121057068891398144/vid/avc1/1280x888/Nu8TUPbQD_xlF0e1.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121057068891398144/vid/avc1/1036x720/iksQ3Oz3a-Pfuin5.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121057068891398144/vid/avc1/388x270/BJv6HwmqorHmdAa3.mp4"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "conversation_id": "2121057086922690707",
+        "created_at": "2026-11-13T04:35:38.000Z",
+        "display_text_range": [
+          11,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T05:35:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121099648261878144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1399935392074272771",
+              "start": 0,
+              "username": "ANRUNGSU1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121099648261878144",
+        "in_reply_to_user_id": "1399935392074272771",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121057086922690707",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ANRUNGSU1 帅"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121057068891398144"
+          ]
+        },
+        "author_id": "1399935392074272771",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10034935437",
+              "name": "ワールドトリガー"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1359238698378817536",
+              "name": "World Trigger"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1359238698378817536",
+              "name": "World Trigger"
+            }
+          }
+        ],
+        "conversation_id": "2121057086922690707",
+        "created_at": "2026-11-13T01:46:31.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:46:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121057086922690707"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 16,
+              "start": 11,
+              "tag": "空閑遊真"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hb6a0u8UYP",
+              "end": 40,
+              "expanded_url": "https://x.com/ANRUNGSU1/status/2121057086922690707/video/1",
+              "media_key": "13_2121057068891398144",
+              "start": 17,
+              "url": "https://t.co/hb6a0u8UYP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121057086922690707",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2121057068891398144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好師！(^з^)-☆\n#空閑遊真 https://t.co/hb6a0u8UYP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "description": "碎碎念小号，照片在亮点。我也不知道怎么了，醒来直接就 8 千粉丝了。",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "0.83 kg",
+        "most_recent_tweet_id": "2121099648261878144",
+        "name": "アイラヨ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1793576698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8368,
+          "following_count": 4212,
+          "like_count": 49763,
+          "listed_count": 19,
+          "media_count": 3738,
+          "tweet_count": 49155
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-02T03:46:42.000Z",
+        "description": "臺灣人❤️🇹🇼❤️ ｜日語只能靠翻譯機｜超喜歡動漫｜境界觸發者激推 ｜偶像學園推！｜畫畫！",
+        "id": "1399935392074272771",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121085104810528898",
+        "name": "出穗(的)貓【狐姆布丁呀】",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1399935392074272771/1774677073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033469393032892416/EnQru6Bs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 4927,
+          "like_count": 15283,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 97
+        },
+        "url": "",
+        "username": "ANRUNGSU1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

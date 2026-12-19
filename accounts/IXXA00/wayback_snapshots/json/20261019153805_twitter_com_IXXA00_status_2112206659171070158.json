@@ -1,0 +1,179 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "conversation_id": "2112015944612708523",
+    "created_at": "2026-10-19T15:38:05.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T16:38:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112206659171070158"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1763922973139120128",
+          "start": 0,
+          "username": "yabuduzhiv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112206659171070158",
+    "in_reply_to_user_id": "1763922973139120128",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112206256660435004",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yabuduzhiv 角度清奇。"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2112206256660435004].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2112206256660435004",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2112206256660435004"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "conversation_id": "2112015944612708523",
+        "created_at": "2026-10-19T15:38:05.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T16:38:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112206659171070158"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1763922973139120128",
+              "start": 0,
+              "username": "yabuduzhiv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112206659171070158",
+        "in_reply_to_user_id": "1763922973139120128",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112206256660435004",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yabuduzhiv 角度清奇。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "description": "孩子爸爸是谁，我不会说。",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁省",
+        "most_recent_tweet_id": "2112206659171070158",
+        "name": "isla.nd",
+        "pinned_tweet_id": "2110926395920843128",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1790759090",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8101,
+          "following_count": 4411,
+          "like_count": 48378,
+          "listed_count": 18,
+          "media_count": 3642,
+          "tweet_count": 47985
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-02T13:43:18.000Z",
+        "description": "万一还有我将相信的",
+        "id": "1763922973139120128",
+        "is_identity_verified": false,
+        "location": "在哪",
+        "most_recent_tweet_id": "2111735984195051737",
+        "name": "Anane",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1763922973139120128/1710046800",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105614883471675392/ixBwnzE0_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 121,
+          "following_count": 682,
+          "like_count": 3869,
+          "listed_count": 0,
+          "media_count": 139,
+          "tweet_count": 2125
+        },
+        "url": "",
+        "username": "yabuduzhiv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

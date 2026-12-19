@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121680823070216192"
+      ]
+    },
+    "author_id": "1739391734491086848",
+    "conversation_id": "2121680830657614259",
+    "created_at": "2026-11-14T19:05:03.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T20:05:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121680830657614259"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/85I1ZZYZnR",
+          "end": 28,
+          "expanded_url": "https://x.com/IXXA00/status/2121680830657614259/photo/1",
+          "media_key": "3_2121680823070216192",
+          "start": 5,
+          "url": "https://t.co/85I1ZZYZnR"
+        },
+        {
+          "display_url": "x.com/GoForItHalycon…",
+          "end": 52,
+          "expanded_url": "https://twitter.com/GoForItHalycon/status/2121547803935805912",
+          "start": 29,
+          "url": "https://t.co/nkbxPD2oCF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121680830657614259",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121680823070216192"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121547803935805912",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谁叫我？ https://t.co/85I1ZZYZnR https://t.co/nkbxPD2oCF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2566,
+        "media_key": "3_2121680823070216192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXG5d6nb0AAlWtJ.jpg",
+        "width": 1843
+      },
+      {
+        "duration_ms": 41984,
+        "height": 852,
+        "media_key": "13_2121547765125959680",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121547765125959680/img/PIwGpLYwjNxW182e.jpg",
+        "public_metrics": {
+          "view_count": 584478
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121547765125959680/vid/avc1/320x568/voWxuWlHzFUcN8ME.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121547765125959680/vid/avc1/480x852/_48walJr3934xXUr.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121547765125959680/pl/h_rA5F75TpXjrO9z.m3u8?v=cfc"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121680823070216192"
+          ]
+        },
+        "author_id": "1739391734491086848",
+        "conversation_id": "2121680830657614259",
+        "created_at": "2026-11-14T19:05:03.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T20:05:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121680830657614259"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/85I1ZZYZnR",
+              "end": 28,
+              "expanded_url": "https://x.com/IXXA00/status/2121680830657614259/photo/1",
+              "media_key": "3_2121680823070216192",
+              "start": 5,
+              "url": "https://t.co/85I1ZZYZnR"
+            },
+            {
+              "display_url": "x.com/GoForItHalycon…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/GoForItHalycon/status/2121547803935805912",
+              "start": 29,
+              "url": "https://t.co/nkbxPD2oCF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121680830657614259",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121680823070216192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121547803935805912",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谁叫我？ https://t.co/85I1ZZYZnR https://t.co/nkbxPD2oCF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121547765125959680"
+          ]
+        },
+        "author_id": "1755575885418438656",
+        "conversation_id": "2121547803935805912",
+        "created_at": "2026-11-14T10:16:27.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T11:16:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121547803935805912"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MbKNFUMlgu",
+              "end": 43,
+              "expanded_url": "https://x.com/GoForItHalycon/status/2121547803935805912/video/1",
+              "media_key": "13_2121547765125959680",
+              "start": 20,
+              "url": "https://t.co/MbKNFUMlgu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121547803935805912",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2121547765125959680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4851,
+          "impression_count": 1466313,
+          "like_count": 22429,
+          "quote_count": 308,
+          "reply_count": 213,
+          "retweet_count": 2219
+        },
+        "reply_settings": "everyone",
+        "text": "友達とバーベキュー❗️✨️楽しすぎ🤩🤩 https://t.co/MbKNFUMlgu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "description": "碎碎念小号，照片在亮点。我也不知道怎么了，醒来直接就 8 千粉丝了。",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "0.83 kg",
+        "most_recent_tweet_id": "2121680830657614259",
+        "name": "アイラヨ",
+        "pinned_tweet_id": "2118153429818425494",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1793576698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8371,
+          "following_count": 4215,
+          "like_count": 49868,
+          "listed_count": 19,
+          "media_count": 3747,
+          "tweet_count": 49225
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-08T12:54:57.000Z",
+        "description": "ちなみにユーザー名の@GoForItHalycon は核P-MODELのアルバムГипноза収録曲「それ行け！Halycon」の英訳です\n鍵 @ByeBye_Halycon\nNEXT→冬コミ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 10,
+                "username": "GoForItHalycon"
+              },
+              {
+                "end": 87,
+                "start": 72,
+                "username": "ByeBye_Halycon"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/22uQwKZfxX",
+                "end": 23,
+                "expanded_url": "https://discord.gg/22uQwKZfxX",
+                "start": 0,
+                "url": "https://t.co/0OvA2uBKa4"
+              }
+            ]
+          }
+        },
+        "id": "1755575885418438656",
+        "is_identity_verified": false,
+        "location": "入って、どうぞ→",
+        "most_recent_tweet_id": "2121593247596269824",
+        "name": "はるぽん",
+        "pinned_tweet_id": "2114008850429075898",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1755575885418438656/1787932824",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109415518142885889/yVOzHJCc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7003,
+          "following_count": 5276,
+          "like_count": 33183,
+          "listed_count": 18,
+          "media_count": 1546,
+          "tweet_count": 8635
+        },
+        "url": "https://t.co/0OvA2uBKa4",
+        "username": "GoForItHalycon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

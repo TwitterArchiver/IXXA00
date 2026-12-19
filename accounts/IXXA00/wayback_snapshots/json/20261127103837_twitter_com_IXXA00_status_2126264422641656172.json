@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1739391734491086848",
+    "conversation_id": "2126198293617398265",
+    "created_at": "2026-11-27T10:38:37.000Z",
+    "display_text_range": [
+      13,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:38:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126264422641656172"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1362960365055668225",
+          "start": 0,
+          "username": "POI74103174"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126264422641656172",
+    "in_reply_to_user_id": "1362960365055668225",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126198293617398265",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@POI74103174 管理员，你又上线啦"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4833,
+        "height": 1438,
+        "media_key": "13_2126198277326733312",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126198277326733312/img/UMsmA8VUvtU_oLiA.jpg",
+        "public_metrics": {
+          "view_count": 593
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126198277326733312/vid/avc1/480x720/9jDC1FFpbbrGJS9g.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126198277326733312/vid/avc1/958x1438/K9W2Bcr5Gz0MTHDf.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126198277326733312/vid/avc1/320x480/RcG0yofMMnTvflho.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126198277326733312/vid/avc1/720x1080/J5-NVl0WqtMgssgp.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126198277326733312/pl/VInhDqu9hMv2p5nC.m3u8"
+          }
+        ],
+        "width": 958
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2126198277297344512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHGEXBbEAAa_Kf.jpg",
+        "width": 2730
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739391734491086848",
+        "conversation_id": "2126198293617398265",
+        "created_at": "2026-11-27T10:38:37.000Z",
+        "display_text_range": [
+          13,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:38:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126264422641656172"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1362960365055668225",
+              "start": 0,
+              "username": "POI74103174"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126264422641656172",
+        "in_reply_to_user_id": "1362960365055668225",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126198293617398265",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@POI74103174 管理员，你又上线啦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126198277326733312",
+            "3_2126198277297344512"
+          ]
+        },
+        "author_id": "1362960365055668225",
+        "conversation_id": "2126198293617398265",
+        "created_at": "2026-11-27T06:15:50.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:15:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126198293617398265"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xubLdjYofb",
+              "end": 34,
+              "expanded_url": "https://x.com/POI74103174/status/2126198293617398265/video/1",
+              "media_key": "13_2126198277326733312",
+              "start": 11,
+              "url": "https://t.co/xubLdjYofb"
+            },
+            {
+              "display_url": "pic.x.com/xubLdjYofb",
+              "end": 34,
+              "expanded_url": "https://x.com/POI74103174/status/2126198293617398265/photo/2",
+              "media_key": "3_2126198277297344512",
+              "start": 11,
+              "url": "https://t.co/xubLdjYofb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126198293617398265",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126198277326733312"
+          },
+          {
+            "media_key": "3_2126198277297344512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 1704,
+          "like_count": 110,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天比较都市机能风🥸 https://t.co/xubLdjYofb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Nanning, Guangxi Zhuangzu Zizhiqu, China",
+              "geo": {
+                "coordinates": [
+                  108.31667,
+                  22.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Nanning",
+              "region": "Guangxi Zhuangzu Zizhiqu"
+            }
+          ]
+        },
+        "description": "你以为因为我穷、低微、不美，矮小，我就没有灵魂，没有心吗?",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁",
+        "most_recent_tweet_id": "2126264422641656172",
+        "name": "isla 🐖",
+        "pinned_tweet_id": "2125765564740337748",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1793576698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8327,
+          "following_count": 3513,
+          "like_count": 50451,
+          "listed_count": 20,
+          "media_count": 3803,
+          "tweet_count": 49813
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-20T03:00:58.000Z",
+        "description": "大变活🐧了（\n饲养员@penguinvisual\n不友任何群体，只爱具体的人。\n小号@POI74103175\n照片是高p本人长这样➡️🗿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 10,
+                "username": "penguinvisual"
+              },
+              {
+                "end": 54,
+                "start": 42,
+                "username": "POI74103175"
+              }
+            ]
+          }
+        },
+        "id": "1362960365055668225",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126209409676354038",
+        "name": "優杏@Poi🍨",
+        "pinned_tweet_id": "2113487009675432364",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1362960365055668225/1794800111",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045474696750321664/K_i_d53j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5767,
+          "following_count": 348,
+          "like_count": 72302,
+          "listed_count": 18,
+          "media_count": 3547,
+          "tweet_count": 28966
+        },
+        "url": "",
+        "username": "POI74103174",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

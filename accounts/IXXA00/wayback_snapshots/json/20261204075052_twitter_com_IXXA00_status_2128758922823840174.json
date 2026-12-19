@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128758881480548352"
+      ]
+    },
+    "author_id": "1739391734491086848",
+    "conversation_id": "2128753162576351560",
+    "created_at": "2026-12-04T07:50:52.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T08:50:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128758922823840174"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1609619970811482112",
+          "start": 0,
+          "username": "3ch4O1H"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0NuiVWPxmG",
+          "end": 35,
+          "expanded_url": "https://x.com/IXXA00/status/2128758922823840174/video/1",
+          "media_key": "13_2128758881480548352",
+          "start": 12,
+          "url": "https://t.co/0NuiVWPxmG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128758922823840174",
+    "in_reply_to_user_id": "1609619970811482112",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2128758881480548352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128753162576351560",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@3ch4O1H 你好 https://t.co/0NuiVWPxmG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8733,
+        "height": 1920,
+        "media_key": "13_2128758881480548352",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128758881480548352/img/tAHyaSbTr0e2S5pt.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128758881480548352/vid/avc1/480x852/ke36PFd5E1PDfPeh.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128758881480548352/vid/avc1/1080x1920/x6Qt6n4mZnqBQKsU.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128758881480548352/pl/dHfMUtesfZdcIQHL.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128758881480548352/vid/avc1/320x568/RolDPtydqKva5FAM.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128758881480548352/vid/avc1/720x1280/ghg08LBXD2Pu7hGP.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128758881480548352"
+          ]
+        },
+        "author_id": "1739391734491086848",
+        "conversation_id": "2128753162576351560",
+        "created_at": "2026-12-04T07:50:52.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T08:50:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128758922823840174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1609619970811482112",
+              "start": 0,
+              "username": "3ch4O1H"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0NuiVWPxmG",
+              "end": 35,
+              "expanded_url": "https://x.com/IXXA00/status/2128758922823840174/video/1",
+              "media_key": "13_2128758881480548352",
+              "start": 12,
+              "url": "https://t.co/0NuiVWPxmG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128758922823840174",
+        "in_reply_to_user_id": "1609619970811482112",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2128758881480548352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128753162576351560",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@3ch4O1H 你好 https://t.co/0NuiVWPxmG"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1609619970811482112",
+        "conversation_id": "2128753162576351560",
+        "created_at": "2026-12-04T07:27:58.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T08:27:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128753162576351560"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128753162576351560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 71,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在网上看见白大褂觉得好看\n在现实中看见觉得恐惧是什么症状"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Nanning, Guangxi Zhuangzu Zizhiqu, China",
+              "geo": {
+                "coordinates": [
+                  108.31667,
+                  22.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Nanning",
+              "region": "Guangxi Zhuangzu Zizhiqu"
+            }
+          ]
+        },
+        "description": "小男女孩，照片在亮点。更近一步：🚪52/188",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "辽宁",
+        "most_recent_tweet_id": "2128758922823840174",
+        "name": "isla🪺",
+        "pinned_tweet_id": "2127931438968570341",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1793576698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8311,
+          "following_count": 2553,
+          "like_count": 50842,
+          "listed_count": 20,
+          "media_count": 3845,
+          "tweet_count": 50191
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-01T18:38:28.000Z",
+        "description": "只有情感能超越时间\n艾克已找到完美的时间线！\n顺男 泛性恋\n保守建制不jz",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/echo4th",
+                "end": 23,
+                "expanded_url": "https://ngl.link/echo4th",
+                "start": 0,
+                "url": "https://t.co/YdmeUcr3R5"
+              }
+            ]
+          }
+        },
+        "id": "1609619970811482112",
+        "is_identity_verified": false,
+        "location": "unknown",
+        "most_recent_tweet_id": "2128753162576351560",
+        "name": "Echo4th",
+        "pinned_tweet_id": "1794811854461730964",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1609619970811482112/1795532365",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121254702499422208/fBPJSiMm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1446,
+          "following_count": 4364,
+          "like_count": 158085,
+          "listed_count": 2,
+          "media_count": 1582,
+          "tweet_count": 46641
+        },
+        "url": "https://t.co/YdmeUcr3R5",
+        "username": "3ch4O1H",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
